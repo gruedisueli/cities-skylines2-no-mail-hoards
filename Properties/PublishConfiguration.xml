@@ -1,0 +1,35 @@
+﻿<Publish>
+	<!--Id must be set in order to update existed mod. it is not required for publishing mod for the first time-->
+	<ModId Value="" />
+	<!--Name of the mod to display to players-->
+	<DisplayName Value="No Mail Hoards" />
+	<!--Short description of the mod-->
+	<ShortDescription Value="This is a workaround for an issue with mail storage in vanilla Cities Skylines 2" />
+	<!--Long description of the mod. Single line or multi line. Supports minimal markdown subset-->
+	<!--LongDescription Value="The vanilla version of Cities Skylines 2 has longstanding issues with mail distribution. One of the issues is caused by storage facilities hoarding mail. This causes the mail delivery system to break down. This mod prevents all storage buildings except postal buildings from storing mail (local mail, unsorted mail, and outgoing mail). While this does not fix the underlying game mechanic, it should significantly reduce mail distribution problems in cities with storage buildings such as cargo train stations, harbors, etc." /-->
+	<LongDescription>
+The vanilla version of Cities Skylines 2 has longstanding issues with mail distribution. One of the issues is caused by storage facilities hoarding mail. This causes the mail delivery system to break down. This mod prevents all storage buildings except postal buildings from storing mail (local mail, unsorted mail, and outgoing mail). While this does not fix the underlying game mechanic, it should significantly reduce mail distribution problems in cities with storage buildings such as cargo train stations, harbors, etc.
+	</LongDescription>
+	<!--Thumbnail-->
+	<Thumbnail Value="Properties/Thumbnail.png" />
+	<!--Screenshot, can be set multiple times-->
+	<Screenshot Value="" />
+	<!--Tag, can be set multiple times-->
+	<Tag Value="" />
+	<!--Link to the forum post where the mod can be discussed-->
+	<ForumLink Value="" />
+	<!--Version of the mod-->
+	<ModVersion Value="1.0" />
+	<!--Recommended version of the base game to use the mod-->
+	<GameVersion Value="1.0.*" />
+	<!--Dependency for the mod, can be set multiple times-->
+	<Dependency Id="" />
+	<!--Required DLC, can be set multiple times. Supported values are "Landmark Buildings", "San Fransisco Set", "Beach Properties", "Urban Promenades", "Modern Architecture"-->
+	<RequiredDLC Value="" />
+	<!--Change log for new version. Single line or multi line. Supports minimal markdown subset-->
+	<ChangeLog Value="" />
+	<!--<ChangeLog>
+	</ChangeLog>-->
+	<!--External link, can be set multiple times. supported types are "discord", "github", "youtube", "twitch", "twitter", "x", "paypal", "patreon", "buymeacoffee", "kofi", "crowdin", "gitlab", "gofundme", "bluesky"-->
+	<ExternalLink Type="" Url="" />
+</Publish>
