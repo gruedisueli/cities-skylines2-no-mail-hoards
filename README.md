@@ -1,6 +1,6 @@
 # No-Mail-Hoards!
 
-![logo](./logo/no-mail-hoards.png)
+![logo](./Logo/no-mail-hoards.png)
 
 Cities Skylines 2 has a number of longstanding bugs associated with the postal delivery system, as noted in forums, including on [Steam Community](https://steamcommunity.com/app/949230/discussions/0/634541622122523694/), and [Reddit](https://www.reddit.com/r/CitiesSkylines2/comments/17l78lw/what_happened_with_this_postsorting_facility_it/). There also are some mods that exist to help fix these issues, including [Magic Mail](https://mods.paradoxplaza.com/mods/125343/Windows). 
 
